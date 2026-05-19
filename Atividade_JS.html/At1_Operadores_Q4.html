@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Q4_Operadores </title>
+</head>
+<body>
+    <script>
+        const idade = Number(prompt("Informe a sua idade (em anos):"));
+        const dias = 365 * idade;
+
+        let anos = parseInt(dias / 365); 
+        let anosR = dias % 365;
+        let meses = parseInt(anosR / 30); 
+        let diasR = anosR % 30; 
+
+        alert("Você viveu: " + anos + " ano(s); " + meses + " mese(s); " + diasR + " dias");
+    </script>
+</body>
+</html>

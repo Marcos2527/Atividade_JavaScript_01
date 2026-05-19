@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Q6_Operadores </title>
+</head>
+<body>
+    <script>
+        const valorT = Number(prompt("Informe o valor do produto: "));
+        const valorD = Number(prompt("Informe o valor pós desconto: "));
+
+        const desconto = valorD / valorT;
+        const porcentagem = valorT - (valorT*desconto);
+
+        alert("A porcentagem foi de: " + porcentagem + "%");
+    </script>
+</body>
+</html>

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Q9_Condicionais </title>
+</head>
+<body>
+    <script>
+        const nadador = Number(prompt("Nadador, informe a sua idade:"))
+
+        if (nadador < 5) {
+            alert("Categoria: Anterior a Infantil A");
+        }
+        else if (nadador >= 5 && nadador <= 7) {
+            alert("Categoria: Infantil A (5-7)");
+        }
+        else if (nadador >= 8 && nadador <= 10) {
+            alert("Categoria: Infantil B (8-10)");
+        } 
+        else if (nadador >= 11 && nadador <= 13) {
+            alert("Categoria: Juvenil A (11-13)");
+        } 
+        else if (nadador >= 14 && nadador <= 17) {
+            alert("Categoria: Juvenil B (14-17)");
+        } 
+        else if (nadador >= 18) {
+            alert("Categoria: Adulto (+18)");
+        } 
+        else {
+            alert("Idade ou Categoria invalida");
+        }
+    </script>
+</body>
+</html>

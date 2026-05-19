@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Q7_Condicionais </title>
+</head>
+<body>
+    <script>
+        const a = Number(prompt("Informe o primeiro número:"));
+        const b = Number(prompt("Informe o segundo número:"));
+
+        if (a === 0 || b === 0) {
+            alert("O zero (0) não sera considerado nesse sistema, insira outro valor");
+        } else if (a % b === 0 || b % a === 0) {
+            alert("Os números " + a + " e " + b + "são múltiplos.");
+        } 
+        else {
+            alert("Os número " + a + " e " + b + " NÃO são múltiplos");
+        }
+    </script>
+</body>
+</html>

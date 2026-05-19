@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Q10_Condicionais </title>
+</head>
+<body>
+    <script>
+        const angulo = Number(prompt("Informe a medida do ângulo:"))
+
+        if (angulo === 0 || angulo === 180) {
+            alert("Classificação: Ângulo raso (0° ou 180°)")
+        }
+        else if (angulo > 0 && angulo < 90) {
+            alert("Classificação: Ângulo agudo (< 90°)")
+        }
+        else if (angulo === 90) {
+            alert("Classificação: Ângulo reto (90°)")
+        }
+        else if (angulo > 90 && angulo < 180) {
+            alert("Classificação: Ângulo obtuso (> 90°, < 180°)")
+        }
+        else if (angulo > 180 && angulo < 360) {
+            alert("Classificação: Ângulo côncavo (> 180°, < 360°)")
+        }
+        else if (angulo === 360) {
+            alert("Classificação: Ângulo completo")
+        }
+        else {
+            alert("Número de medida invalido ou fora da classificação")
+        }
+    </script>
+</body>
+</html>
